@@ -1,5 +1,6 @@
-streamlit
-pandas
-numpy
+python=3.13.9
+streamlit=1.7.2
+pandas=2.3.3
+numpy=2.3.5
 scikit-learn=1.7.2
-joblib
+joblib=1.5.2
